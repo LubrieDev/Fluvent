@@ -1,20 +1,22 @@
 # Fluvent
 
 Fluvent is a typeface in development, planned as a superfamily with Serif, Sans
-and Mono branches. This repository is its first public preview: **Fluvent Serif
-Regular, lowercase letters only**.
+and Mono branches. This repository is its public preview: **Fluvent Serif
+Regular, capital and lowercase letters**.
 
 ![Fluvent Serif specimen](documentation/specimen.png)
 
 ## What the preview contains
 
-- The lowercase letters `a`–`z` and the space.
+- The capital letters `A`–`Z`, the lowercase letters `a`–`z` and the space.
+- Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
+  `Wa`, `Yo`, `AV`, `Fa` and `LT`.
 - Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
   collide with the dot of the `i` or the `j`.
 - One weight: Regular.
 
-Capitals, figures, punctuation, accented letters and every other character are
-not included yet. Applications show them in a fallback font.
+Figures, punctuation, accented letters and every other character are not
+included yet. Applications show them in a fallback font.
 
 The font is unhinted, so on Windows it may look softer at small sizes than a
 hinted font.
@@ -45,10 +47,15 @@ hinted font.
 
 ## Roadmap
 
-1. Capitals, figures and punctuation for Fluvent Serif.
+1. Figures and punctuation for Fluvent Serif.
 2. Accented letters and the rest of the Spanish set (`ñ`, `¿`, `¡`, `«`, `»`).
 3. Bold, with the Regular and Bold masters interpolating into a variable font.
 4. Fluvent Sans and Fluvent Mono.
+
+## Changes
+
+- **0.200:** capital letters `A`–`Z` and kerning.
+- **0.100:** lowercase letters `a`–`z`, with the `fi` and `fj` ligatures.
 
 ## License
 
