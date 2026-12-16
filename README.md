@@ -2,20 +2,24 @@
 
 Fluvent is a typeface in development, planned as a superfamily with Serif, Sans
 and Mono branches. This repository is its public preview: **Fluvent Serif
-Regular, capital and lowercase letters**.
+Regular, capital and lowercase letters and figures**.
 
 ![Fluvent Serif specimen](documentation/specimen.png)
 
 ## What the preview contains
 
-- The capital letters `A`–`Z`, the lowercase letters `a`–`z` and the space.
+- The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
+  `0`–`9` and the space.
 - Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
-  `Wa`, `Yo`, `AV`, `Fa` and `LT`.
+  `Wa`, `Yo`, `AV`, `Fa` and `LT`, and between figures, such as `74`, `75` and
+  `17`.
+- Tabular figures (OpenType `tnum`), all of one width, so columns of numbers
+  line up. They are off by default; text uses the proportional figures.
 - Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
   collide with the dot of the `i` or the `j`.
 - One weight: Regular.
 
-Figures, punctuation, accented letters and every other character are not
+Punctuation, accented letters and every other character are not
 included yet. Applications show them in a fallback font.
 
 The font is unhinted, so on Windows it may look softer at small sizes than a
@@ -43,17 +47,24 @@ hinted font.
   font-style: normal;
   font-display: swap;
 }
+
+/* tables: figures of one width */
+td.number {
+  font-variant-numeric: tabular-nums;
+}
 ```
 
 ## Roadmap
 
-1. Figures and punctuation for Fluvent Serif.
+1. Punctuation and symbols for Fluvent Serif.
 2. Accented letters and the rest of the Spanish set (`ñ`, `¿`, `¡`, `«`, `»`).
 3. Bold, with the Regular and Bold masters interpolating into a variable font.
 4. Fluvent Sans and Fluvent Mono.
 
 ## Changes
 
+- **0.300:** figures `0`–`9`, with kerning between figures and tabular figures
+  (`tnum`).
 - **0.200:** capital letters `A`–`Z` and kerning.
 - **0.100:** lowercase letters `a`–`z`, with the `fi` and `fj` ligatures.
 
