@@ -2,25 +2,43 @@
 
 Fluvent is a typeface in development, planned as a superfamily with Serif, Sans
 and Mono branches. This repository is its public preview: **Fluvent Serif
-Regular, capital and lowercase letters and figures**.
+Regular: letters, figures, punctuation, accented letters and mathematical symbols**.
 
-![Fluvent Serif specimen](documentation/specimen.png)
+![Fluvent Serif](documentation/specimen-cover.png)
+
+| | |
+|---|---|
+| ![Alphabet](documentation/specimen-alphabet.png) | ![Figures](documentation/specimen-figures.png) |
+| ![Punctuation and symbols](documentation/specimen-punctuation.png) | ![Accented letters](documentation/specimen-accents.png) |
+
+![Mathematical symbols](documentation/specimen-math.png)
+
+![Text](documentation/specimen-text.png)
 
 ## What the preview contains
 
 - The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
   `0`–`9` and the space.
+- Punctuation and symbols: the ASCII set, `¡ ¿ « » ‹ ›`, curly quotes
+  `‘ ’ “ ” ‚ „`, `… – — · § © ª º ° €`.
+- Accented letters for Spanish, French, Portuguese and German: `á é í ó ú ñ ü
+  ç`, `à è ì ò ù`, `â ê î ô û`, `ã õ`, `ä ë ï ö ÿ`, their capitals, and the
+  combining accents.
+- Mathematical symbols: `+ − ± × ÷ = ≠ ≈ < > ≤ ≥ ¬`, `∀ ∃ ∈ ⊂ ⊕`, `∑ ∏ ∫ √ ∞ ∂ ∇ ∆ Δ`
+  and the double-struck sets `ℂ ℕ ℚ ℝ ℤ`, plus `¢ £ ¥ ® ™ ¶ µ ‰ ′ ″` and the
+  no-break spaces.
 - Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
-  `Wa`, `Yo`, `AV`, `Fa` and `LT`, and between figures, such as `74`, `75` and
-  `17`.
+  `Wa`, `Yo`, `AV`, `Fa` and `LT`, between figures, such as `74`, `75` and
+  `17`, and with punctuation, such as `“A”`, `T.`, `V,` and `L’`.
 - Tabular figures (OpenType `tnum`), all of one width, so columns of numbers
   line up. They are off by default; text uses the proportional figures.
 - Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
   collide with the dot of the `i` or the `j`.
 - One weight: Regular.
 
-Punctuation, accented letters and every other character are not
-included yet. Applications show them in a fallback font.
+Arrows, set operators beyond `∈ ⊂ ⊕`, Greek letters (apart from `Δ`), other
+scripts and every other character are not included yet. Applications show them
+in a fallback font.
 
 The font is unhinted, so on Windows it may look softer at small sizes than a
 hinted font.
@@ -56,13 +74,15 @@ td.number {
 
 ## Roadmap
 
-1. Punctuation and symbols for Fluvent Serif.
-2. Accented letters and the rest of the Spanish set (`ñ`, `¿`, `¡`, `«`, `»`).
-3. Bold, with the Regular and Bold masters interpolating into a variable font.
-4. Fluvent Sans and Fluvent Mono.
+1. The rest of the mathematical block (arrows, set operators, Greek letters).
+2. Bold, with the Regular and Bold masters interpolating into a variable font.
+3. Fluvent Sans and Fluvent Mono.
 
 ## Changes
 
+- **0.400:** punctuation and symbols, accented letters, kerning with
+  punctuation, mathematical symbols (`∑ ∏ ∫ √ ∞ ∂ ∇ ∆ ∀ ∃ ∈ ⊂ ⊕ ≈ ≠ ≤ ≥`, operators and
+  the sets `ℂ ℕ ℚ ℝ ℤ`) and a new specimen.
 - **0.300:** figures `0`–`9`, with kerning between figures and tabular figures
   (`tnum`).
 - **0.200:** capital letters `A`–`Z` and kerning.
