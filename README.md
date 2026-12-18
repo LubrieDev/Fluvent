@@ -24,7 +24,9 @@ Regular: letters, figures, punctuation, accented letters and mathematical symbol
 - Accented letters for Spanish, French, Portuguese and German: `á é í ó ú ñ ü
   ç`, `à è ì ò ù`, `â ê î ô û`, `ã õ`, `ä ë ï ö ÿ`, their capitals, and the
   combining accents.
-- Mathematical symbols: `+ − ± × ÷ = ≠ ≈ < > ≤ ≥ ¬`, `∀ ∃ ∈ ⊂ ⊕`, `∑ ∏ ∫ √ ∞ ∂ ∇ ∆ Δ`
+- Mathematical symbols: operators and relations `+ − ± × ÷ = ≠ ≈ ≡ < > ≤ ≥ ≪ ≫ ¬`,
+  sets and logic `∀ ∃ ∈ ∉ ∋ ⊂ ⊃ ⊆ ⊇ ⊕ ∅ ∧ ∨ ∩ ∪ ∴ ∵ ∝`, geometry `∠ ⊥ ∥ ∘`,
+  arrows `← → ↔ ⇐ ⇒ ⇔`, `∑ ∏ ∫ √ ∞ ∂ ∇ ∆ Δ`
   and the double-struck sets `ℂ ℕ ℚ ℝ ℤ`, plus `¢ £ ¥ ® ™ ¶ µ ‰ ′ ″` and the
   no-break spaces.
 - Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
@@ -32,12 +34,14 @@ Regular: letters, figures, punctuation, accented letters and mathematical symbol
   `17`, and with punctuation, such as `“A”`, `T.`, `V,` and `L’`.
 - Tabular figures (OpenType `tnum`), all of one width, so columns of numbers
   line up. They are off by default; text uses the proportional figures.
+- Superscript and subscript figures `⁰¹²³⁴⁵⁶⁷⁸⁹` and `₀₁₂₃₄₅₆₇₈₉` (also OpenType `sups`
+  and `subs`), for footnotes, powers, chemical formulas and indices.
 - Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
   collide with the dot of the `i` or the `j`.
 - One weight: Regular.
 
-Arrows, set operators beyond `∈ ⊂ ⊕`, Greek letters (apart from `Δ`), other
-scripts and every other character are not included yet. Applications show them
+Greek letters (apart from `Δ`), other scripts and every other character are
+not included yet. Applications show them
 in a fallback font.
 
 The font is unhinted, so on Windows it may look softer at small sizes than a
@@ -74,12 +78,17 @@ td.number {
 
 ## Roadmap
 
-1. The rest of the mathematical block (arrows, set operators, Greek letters).
+1. Greek letters, the rest of the mathematical block and the symbol set for Bold.
 2. Bold, with the Regular and Bold masters interpolating into a variable font.
 3. Fluvent Sans and Fluvent Mono.
 
 ## Changes
 
+- **0.500:** the mathematical block completed and redrawn: operators and relations
+  (`≡ ≪ ≫`), set and logic signs (`∉ ∋ ⊃ ⊆ ⊇ ∅ ∧ ∨ ∩ ∪ ∴ ∵ ∝`), geometry
+  (`∠ ⊥ ∥ ∘`) and arrows (`← → ↔ ⇐ ⇒ ⇔`), with one stroke weight and the same
+  terminals in all of them; superscript and subscript figures (`sups`, `subs`);
+  the `¬` with terminals; and an updated specimen.
 - **0.400:** punctuation and symbols, accented letters, kerning with
   punctuation, mathematical symbols (`∑ ∏ ∫ √ ∞ ∂ ∇ ∆ ∀ ∃ ∈ ⊂ ⊕ ≈ ≠ ≤ ≥`, operators and
   the sets `ℂ ℕ ℚ ℝ ℤ`) and a new specimen.
