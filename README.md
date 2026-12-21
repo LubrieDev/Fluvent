@@ -1,8 +1,9 @@
 # Fluvent
 
-Fluvent is a typeface in development, planned as a superfamily with Serif, Sans
-and Mono branches. This repository is its public preview: **Fluvent Serif
-Regular: letters, figures, punctuation, accented letters and mathematical symbols**.
+Fluvent is a typeface planned as a superfamily with Serif, Sans and Mono
+branches. This repository publishes the first finished branch: **Fluvent Serif,
+Regular and Bold**, with letters, figures, punctuation, accented letters and
+mathematical symbols, as static fonts and as a variable font.
 
 ![Fluvent Serif](documentation/specimen-cover.png)
 
@@ -13,10 +14,15 @@ Regular: letters, figures, punctuation, accented letters and mathematical symbol
 
 ![Mathematical symbols](documentation/specimen-math.png)
 
+![Weights](documentation/specimen-weights.png)
+
 ![Text](documentation/specimen-text.png)
 
-## What the preview contains
+## What the fonts contain
 
+- Two weights, Regular (400) and Bold (700), and a variable font with the
+  weight axis (`wght`, 400 to 700) that also gives Medium (500) and every weight
+  in between.
 - The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
   `0`–`9` and the space.
 - Punctuation and symbols: the ASCII set, `¡ ¿ « » ‹ ›`, curly quotes
@@ -30,42 +36,55 @@ Regular: letters, figures, punctuation, accented letters and mathematical symbol
   and the double-struck sets `ℂ ℕ ℚ ℝ ℤ`, plus `¢ £ ¥ ® ™ ¶ µ ‰ ′ ″` and the
   no-break spaces.
 - Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
-  `Wa`, `Yo`, `AV`, `Fa` and `LT`, between figures, such as `74`, `75` and
-  `17`, and with punctuation, such as `“A”`, `T.`, `V,` and `L’`.
+  `Wa`, `Yo`, `AV`, `Fa`, `LT` and `ab`, between figures, such as `74`, `75`
+  and `17`, and with punctuation, such as `“A”`, `T.`, `V,` and `L’`.
 - Tabular figures (OpenType `tnum`), all of one width, so columns of numbers
   line up. They are off by default; text uses the proportional figures.
-- Superscript and subscript figures `⁰¹²³⁴⁵⁶⁷⁸⁹` and `₀₁₂₃₄₅₆₇₈₉` (also OpenType `sups`
-  and `subs`), for footnotes, powers, chemical formulas and indices.
+- Superscript and subscript figures `⁰¹²³⁴⁵⁶⁷⁸⁹` and `₀₁₂₃₄₅₆₇₈₉`, and the
+  superscript minus `⁻` (also OpenType `sups` and `subs`), for footnotes, powers
+  such as `10⁻³`, chemical formulas and indices.
 - Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
   collide with the dot of the `i` or the `j`.
-- One weight: Regular.
 
 Greek letters (apart from `Δ`), other scripts and every other character are
-not included yet. Applications show them
-in a fallback font.
+not included. Applications show them in a fallback font.
 
-The font is unhinted, so on Windows it may look softer at small sizes than a
-hinted font.
+The fonts are unhinted, so on Windows they may look softer at small sizes than
+hinted fonts.
 
 ## Files
 
 | File | Use |
 |---|---|
-| `fonts/ttf/FluventSerif-Regular.ttf` | Desktop applications |
-| `fonts/webfonts/FluventSerif-Regular.woff2` | Websites |
+| `fonts/ttf/FluventSerif-Regular.ttf`, `FluventSerif-Bold.ttf` | Desktop applications |
+| `fonts/variable/FluventSerif[wght].ttf` | Desktop applications that support variable fonts |
+| `fonts/webfonts/FluventSerif[wght].woff2` | Websites (every weight from 400 to 700 in one file) |
+| `fonts/webfonts/FluventSerif-Regular.woff2`, `FluventSerif-Bold.woff2` | Websites, static weights |
+
+Install either the static fonts or the variable font, not both: two fonts with
+the same family name can confuse some applications.
 
 ## Installing
 
-- **Linux:** copy the `.ttf` to `~/.local/share/fonts/` and run `fc-cache -f`.
-- **Windows and macOS:** open the `.ttf` and choose *Install*.
+- **Linux:** copy the `.ttf` files to `~/.local/share/fonts/` and run `fc-cache -f`.
+- **Windows and macOS:** open each `.ttf` and choose *Install*.
 
 ## Using it on the web
 
 ```css
 @font-face {
   font-family: "Fluvent Serif";
-  src: url("FluventSerif-Regular.woff2") format("woff2");
-  font-weight: 400;
+  src: url("FluventSerif[wght].woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* or, with the static files */
+@font-face {
+  font-family: "Fluvent Serif";
+  src: url("FluventSerif-Bold.woff2") format("woff2");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -78,12 +97,18 @@ td.number {
 
 ## Roadmap
 
-1. Greek letters, the rest of the mathematical block and the symbol set for Bold.
-2. Bold, with the Regular and Bold masters interpolating into a variable font.
-3. Fluvent Sans and Fluvent Mono.
+1. Fluvent Sans and Fluvent Mono.
+2. Greek letters and more of the Latin set (`ß ø æ œ`, fractions) for every branch.
 
 ## Changes
 
+- **1.000:** Fluvent Serif is finished. Bold (700), derived point for point from
+  the Regular so the two interpolate, and a variable font with the weight axis
+  (400 to 700, with a Medium instance); tighter spacing after `a` (`ab`, `at`,
+  `au`, `av`, `ad`); superscript and subscript figures set closer together, so
+  `x¹⁰` and `a₁₃` keep the rhythm of `10`; the superscript minus `⁻`; a rounder
+  inside to the hook of `f`, `fi` and `fj`; stray double points removed from a
+  few outlines; and a specimen with the weights.
 - **0.500:** the mathematical block completed and redrawn: operators and relations
   (`≡ ≪ ≫`), set and logic signs (`∉ ∋ ⊃ ⊆ ⊇ ∅ ∧ ∨ ∩ ∪ ∴ ∵ ∝`), geometry
   (`∠ ⊥ ∥ ∘`) and arrows (`← → ↔ ⇐ ⇒ ⇔`), with one stroke weight and the same
