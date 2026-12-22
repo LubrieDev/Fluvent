@@ -118,6 +118,11 @@ td.number {
 
 ## Changes
 
+- **1.101:** Fluvent Sans Serif: narrower `W` and `w`, with the diagonals brought
+  closer together at the same stroke weight; the tilde accent of `ñ Ñ ã õ Ã Õ` (and
+  the combining tilde) now has the shape of the `~` sign, with straight-cut ends;
+  more white between `R` and `a`, so `Rápido` no longer looks tight, and between `w`
+  and its neighbours. Fluvent Serif has no design changes.
 - **1.100:** Fluvent Sans Serif, a new family with the same characters, weights and
   features as the Serif. In Fluvent Serif: a static Medium (500); a redrawn `G`;
   mathematical signs, arrows and symbols such as `%`, `#` and `/` with one common
