@@ -122,8 +122,8 @@ td.number {
   features as the Serif. In Fluvent Serif: a static Medium (500); a redrawn `G`;
   mathematical signs, arrows and symbols such as `%`, `#` and `/` with one common
   stroke, that of the dashes; acute and grave accents with a level foot, centred
-  over the letter by that foot; and figures `0 3 6 8 9` that keep the height of
-  the others at small sizes on screen.
+  over the letter by that foot; and figures, `€` and `£` at the height of the
+  capitals, so they stay level with each other at every size on screen.
 - **1.000:** Fluvent Serif is finished. Bold (700), derived point for point from
   the Regular so the two interpolate, and a variable font with the weight axis
   (400 to 700, with a Medium instance); tighter spacing after `a` (`ab`, `at`,
