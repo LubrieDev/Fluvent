@@ -6,6 +6,9 @@ and **Fluvent Sans Serif**, in Regular, Medium and Bold, with letters, figures,
 punctuation, accented letters and mathematical symbols, as static fonts and as
 variable fonts. Both cover the same characters.
 
+**Status:** the designs of Fluvent Serif and Fluvent Sans Serif are final. Fluvent Mono
+is in development and is not published yet.
+
 ![Fluvent Serif and Fluvent Sans Serif](documentation/specimen-family.png)
 
 ## Fluvent Serif
@@ -118,6 +121,19 @@ td.number {
 
 ## Changes
 
+- **1.102:** the final designs of both families, adjusted for text at small sizes.
+  Fluvent Serif: a firmer Regular, with heavier thin strokes and joins, and a Bold
+  raised to match; firmer figures with more space around them, so `1284` no longer
+  runs together, and a level foot in the `0`; slightly wider letter and word
+  spacing, so text takes about 4% more room; a longer, firmer tail in the comma, the
+  semicolon and the curly quotes; a heavier ring in the `@`; new `« » ‹ ›`, with
+  the shape of those of the Sans Serif and short serifs; and more room after the `G`
+  and in `fa`, `fe` and `fr`. Fluvent Sans Serif: many letter pairs that stood too
+  close are opened, such as `ge`, `ra`, `Pa` and `Rá`, and `Ka` no longer touches in
+  Bold; slightly wider word spaces; a slightly firmer Regular and a clearly heavier
+  Bold; more white between the hyphen and `1` or `7`, as in `07-12`, and in `22` and
+  `33`; more room between the angle and the bar of `≤ ≥`; and the `⊕` of the Medium,
+  which was drawn wrong, corrected.
 - **1.101:** Fluvent Sans Serif: narrower `W` and `w`, with the diagonals brought
   closer together at the same stroke weight; the tilde accent of `ñ Ñ ã õ Ã Õ` (and
   the combining tilde) now has the shape of the `~` sign, with straight-cut ends;
