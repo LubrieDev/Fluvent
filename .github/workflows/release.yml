@@ -51,7 +51,7 @@ jobs:
         run: |
           mkdir dist
           VERSION="${TAG#v}"
-          for family in Serif SansSerif; do
+          for family in Serif SansSerif Mono; do
             zip -j "dist/Fluvent${family}-${VERSION}.zip" fonts/ttf/Fluvent${family}-*.ttf \
               fonts/variable/Fluvent${family}\[wght\].ttf fonts/webfonts/Fluvent${family}-*.woff2 \
               fonts/webfonts/Fluvent${family}\[wght\].woff2 OFL.txt AUTHORS.txt

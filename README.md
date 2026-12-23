@@ -1,15 +1,14 @@
 # Fluvent
 
-Fluvent is a typeface planned as a superfamily with Serif, Sans Serif
-and Mono branches. This repository publishes the two finished branches, **Fluvent Serif**
-and **Fluvent Sans Serif**, in Regular, Medium and Bold, with letters, figures,
-punctuation, accented letters and mathematical symbols, as static fonts and as
-variable fonts. Both cover the same characters.
+Fluvent is a type superfamily with three branches: **Fluvent Serif**, **Fluvent Sans
+Serif** and **Fluvent Mono**. Each one comes in Regular, Medium and Bold, with letters,
+figures, punctuation, accented letters and mathematical symbols, as static fonts and as
+a variable font. The three cover the same characters, and the Mono adds the box-drawing
+and block characters that terminal programs use.
 
-**Status:** the designs of Fluvent Serif and Fluvent Sans Serif are final. Fluvent Mono
-is in development and is not published yet.
+**Status:** the designs of the three families are final.
 
-![Fluvent Serif and Fluvent Sans Serif](documentation/specimen-family.png)
+![Fluvent Serif, Fluvent Sans Serif and Fluvent Mono](documentation/specimen-family.png)
 
 ## Fluvent Serif
 
@@ -35,9 +34,25 @@ is in development and is not published yet.
 
 ![Text](documentation/specimen-sans-text.png)
 
+## Fluvent Mono
+
+![Fluvent Mono](documentation/specimen-mono-cover.png)
+
+![Code](documentation/specimen-mono-code.png)
+
+| | |
+|---|---|
+| ![Alphabet](documentation/specimen-mono-alphabet.png) | ![Figures](documentation/specimen-mono-figures.png) |
+| ![Punctuation and symbols](documentation/specimen-mono-punctuation.png) | ![Accented letters](documentation/specimen-mono-accents.png) |
+| ![Mathematical symbols](documentation/specimen-mono-math.png) | ![Weights](documentation/specimen-mono-weights.png) |
+
+![Box drawing and blocks](documentation/specimen-mono-boxes.png)
+
+![Text](documentation/specimen-mono-text.png)
+
 ## What the fonts contain
 
-- Two families, Serif and Sans Serif, each with three weights, Regular (400), Medium
+- Three families, Serif, Sans Serif and Mono, each with three weights, Regular (400), Medium
   (500) and Bold (700), and a variable font with the weight axis (`wght`, 400 to
   700) that gives every weight in between.
 - The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
@@ -52,16 +67,23 @@ is in development and is not published yet.
   arrows `← → ↔ ⇐ ⇒ ⇔`, `∑ ∏ ∫ √ ∞ ∂ ∇ ∆ Δ`
   and the double-struck sets `ℂ ℕ ℚ ℝ ℤ`, plus `¢ £ ¥ ® ™ ¶ µ ‰ ′ ″` and the
   no-break spaces.
-- Kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
+- In the Mono, every character has the same width (600 units of 1000; the combining
+  accents take none), the `0` has a dot that sets it apart from the `O`, and `1`, `l`
+  and `I` have different shapes.
+- Only in the Mono: the 160 box-drawing and block characters (U+2500 to U+259F), such as
+  `┌ ─ ┐ │ ╭ ╮ ═ ║ █ ▌ ░`.
+- In the Serif and the Sans Serif: kerning (OpenType `kern`) for the pairs that need it, such as `To`, `Va`,
   `Wa`, `Yo`, `AV`, `Fa`, `LT` and `ab`, between figures, such as `74`, `75`
   and `17`, and with punctuation, such as `“A”`, `T.`, `V,` and `L’`.
-- Tabular figures (OpenType `tnum`), all of one width, so columns of numbers
-  line up. They are off by default; text uses the proportional figures.
+- Tabular figures (OpenType `tnum`) in the Serif and the Sans Serif, all of one width,
+  so columns of numbers line up. They are off by default; text uses the proportional
+  figures. In the Mono, all figures already have one width.
 - Superscript and subscript figures `⁰¹²³⁴⁵⁶⁷⁸⁹` and `₀₁₂₃₄₅₆₇₈₉`, and the
-  superscript minus `⁻` (also OpenType `sups` and `subs`), for footnotes, powers
+  superscript minus `⁻` (also OpenType `sups` and `subs` in the Serif and the Sans Serif), for footnotes, powers
   such as `10⁻³`, chemical formulas and indices.
-- Ligatures for `fi` and `fj` (OpenType `liga`), so the hook of the `f` does not
+- Ligatures for `fi` and `fj` (OpenType `liga`) in the Serif and the Sans Serif, so the hook of the `f` does not
   collide with the dot of the `i` or the `j`; in the Sans Serif, an arch joins both letters.
+  The Mono has no ligatures: code shows exactly the characters it contains.
 
 Greek letters (apart from `Δ`), other scripts and every other character are
 not included. Applications show them in a fallback font.
@@ -73,10 +95,10 @@ hinted fonts.
 
 | File | Use |
 |---|---|
-| `fonts/ttf/FluventSerif-*.ttf`, `FluventSansSerif-*.ttf` | Desktop applications: Regular, Medium and Bold |
-| `fonts/variable/FluventSerif[wght].ttf`, `FluventSansSerif[wght].ttf` | Desktop applications that support variable fonts |
-| `fonts/webfonts/FluventSerif[wght].woff2`, `FluventSansSerif[wght].woff2` | Websites (every weight from 400 to 700 in one file) |
-| `fonts/webfonts/FluventSerif-*.woff2`, `FluventSansSerif-*.woff2` | Websites, static weights |
+| `fonts/ttf/FluventSerif-*.ttf`, `FluventSansSerif-*.ttf`, `FluventMono-*.ttf` | Desktop applications, code editors and terminals: Regular, Medium and Bold |
+| `fonts/variable/FluventSerif[wght].ttf`, `FluventSansSerif[wght].ttf`, `FluventMono[wght].ttf` | Desktop applications that support variable fonts |
+| `fonts/webfonts/FluventSerif[wght].woff2`, `FluventSansSerif[wght].woff2`, `FluventMono[wght].woff2` | Websites (every weight from 400 to 700 in one file) |
+| `fonts/webfonts/FluventSerif-*.woff2`, `FluventSansSerif-*.woff2`, `FluventMono-*.woff2` | Websites, static weights |
 
 For each family, install either the static fonts or the variable font, not both: two fonts with
 the same family name can confuse some applications.
@@ -85,6 +107,15 @@ the same family name can confuse some applications.
 
 - **Linux:** copy the `.ttf` files to `~/.local/share/fonts/` and run `fc-cache -f`.
 - **Windows and macOS:** open each `.ttf` and choose *Install*.
+
+Then pick **Fluvent Mono** as the font of your terminal or code editor. In VS Code:
+
+```json
+"editor.fontFamily": "Fluvent Mono, monospace"
+```
+
+Close every window of a terminal that was open during the installation: it can keep the
+measurements of the previous font until it starts again.
 
 ## Using it on the web
 
@@ -105,8 +136,17 @@ the same family name can confuse some applications.
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Fluvent Mono";
+  src: url("FluventMono[wght].woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 body { font-family: "Fluvent Serif", serif; }
 h1, nav, button { font-family: "Fluvent Sans Serif", sans-serif; }
+code, pre { font-family: "Fluvent Mono", monospace; }
 
 /* tables: figures of one width */
 td.number {
@@ -116,11 +156,15 @@ td.number {
 
 ## Roadmap
 
-1. Fluvent Mono.
-2. Greek letters and more of the Latin set (`ß ø æ œ`, fractions) for every branch.
+- Greek letters and more of the Latin set (`ß ø æ œ`, fractions) for every branch.
 
 ## Changes
 
+- **1.103:** Fluvent Mono, a new family for code and the terminal, with the characters and
+  weights of the other two, built on the shapes and the stroke weight of the Sans Serif,
+  plus the box-drawing and block characters. Fluvent Sans Serif: the diagonal of the `2` is now as heavy as the rest of
+  the figure; it used to thin out towards the foot, most visibly in Bold. `²` and `₂`
+  follow it. Nothing else changes in it, and Fluvent Serif has no design changes.
 - **1.102:** the final designs of both families, adjusted for text at small sizes.
   Fluvent Serif: a firmer Regular, with heavier thin strokes and joins, and a Bold
   raised to match; firmer figures with more space around them, so `1284` no longer
