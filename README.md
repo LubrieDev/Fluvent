@@ -160,6 +160,9 @@ td.number {
 
 ## Changes
 
+- **1.104:** Fluvent Sans Serif: the `1` now has a wide foot serif, level on the left with
+  its flag. `¹` and `₁` follow it. The `1` is wider, so lines with figures may break
+  differently. Fluvent Serif and Fluvent Mono have no design changes.
 - **1.103:** Fluvent Mono, a new family for code and the terminal, with the characters and
   weights of the other two, built on the shapes and the stroke weight of the Sans Serif,
   plus the box-drawing and block characters. Fluvent Sans Serif: the diagonal of the `2` is now as heavy as the rest of
