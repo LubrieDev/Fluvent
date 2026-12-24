@@ -160,6 +160,10 @@ td.number {
 
 ## Changes
 
+- **1.105:** Fluvent Sans Serif: the lowercase is spaced more evenly. Words such as `foci`,
+  `axes` or `directrices` no longer look broken apart: straight stems have a little more
+  room and `r`, `t`, `f` and `x` sit closer to their neighbours. No drawing changes; lines
+  may break slightly differently. Fluvent Serif and Fluvent Mono have no design changes.
 - **1.104:** Fluvent Sans Serif: the `1` now has a wide foot serif, level on the left with
   its flag. `¹` and `₁` follow it. The `1` is wider, so lines with figures may break
   differently. Fluvent Serif and Fluvent Mono have no design changes.
