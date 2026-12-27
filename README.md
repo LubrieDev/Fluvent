@@ -58,7 +58,7 @@ and block characters that terminal programs use.
 - The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
   `0`–`9` and the space.
 - Latin Extended letters for other European languages and more, such as `ß æ œ ø ð þ`,
-  `ą ć č ę ł ń ő ř š ž` and their capitals, with their combining marks.
+  `ą ć č ę ł ń ř š ž` and their capitals, with their combining marks.
 - Fractions `½ ⅓ ¼ ⅛`, currencies `₱ ₩ ₹ ₽`, the Greek letters `Π Ω μ π`, and symbols
   such as `† ‡ • ‽ № ℅ ↑ ↓ ★ ♠ ♣ ♥ ♦ ♪ ✓ ⟨ ⟩`.
 - Punctuation and symbols: the ASCII set, `¡ ¿ « » ‹ ›`, curly quotes
@@ -164,6 +164,10 @@ td.number {
 
 ## Changes
 
+- **1.107:** Fluvent Serif: the hook of the `e` ends lower and just inside the bowl,
+  with a wider opening under the bar, in every weight. The accented forms, `ę`, `æ` and `œ` follow it. Widths
+  and kerning are the same, so lines do not break differently. Fluvent Sans Serif and Fluvent Mono
+  have no design changes. The specimen images now show every character of the fonts.
 - **1.106:** the three families gain the same new characters: Latin Extended letters such as
   `ß æ œ ø ð þ ł č ę`, fractions, more currencies, `Π Ω μ π` and symbols such as `✓ ★ ‽ №`.
   A review of every glyph then fixed curves, joins and accent placement. In Fluvent Serif the
