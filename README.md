@@ -57,6 +57,10 @@ and block characters that terminal programs use.
   700) that gives every weight in between.
 - The capital letters `A`–`Z`, the lowercase letters `a`–`z`, the figures
   `0`–`9` and the space.
+- Latin Extended letters for other European languages and more, such as `ß æ œ ø ð þ`,
+  `ą ć č ę ł ń ő ř š ž` and their capitals, with their combining marks.
+- Fractions `½ ⅓ ¼ ⅛`, currencies `₱ ₩ ₹ ₽`, the Greek letters `Π Ω μ π`, and symbols
+  such as `† ‡ • ‽ № ℅ ↑ ↓ ★ ♠ ♣ ♥ ♦ ♪ ✓ ⟨ ⟩`.
 - Punctuation and symbols: the ASCII set, `¡ ¿ « » ‹ ›`, curly quotes
   `‘ ’ “ ” ‚ „`, `… – — · § © ª º ° €`.
 - Accented letters for Spanish, French, Portuguese and German: `á é í ó ú ñ ü
@@ -85,7 +89,7 @@ and block characters that terminal programs use.
   collide with the dot of the `i` or the `j`; in the Sans Serif, an arch joins both letters.
   The Mono has no ligatures: code shows exactly the characters it contains.
 
-Greek letters (apart from `Δ`), other scripts and every other character are
+The rest of the Greek alphabet, other scripts and every other character are
 not included. Applications show them in a fallback font.
 
 The fonts are unhinted, so on Windows they may look softer at small sizes than
@@ -156,10 +160,17 @@ td.number {
 
 ## Roadmap
 
-- Greek letters and more of the Latin set (`ß ø æ œ`, fractions) for every branch.
+- The full Greek alphabet and other scripts.
 
 ## Changes
 
+- **1.106:** the three families gain the same new characters: Latin Extended letters such as
+  `ß æ œ ø ð þ ł č ę`, fractions, more currencies, `Π Ω μ π` and symbols such as `✓ ★ ‽ №`.
+  A review of every glyph then fixed curves, joins and accent placement. In Fluvent Serif the
+  serifs of the `H` are as heavy as those of the other capitals, `ñ` and the accented `u`
+  are centred, and the top serif of `R` and two serifs of `x` were evened out. In Fluvent Sans
+  Serif the lower curve of `G` and `a` in Bold no longer flattens before the stem, and `S`,
+  `s`, `p` and `@` are smoother. Some lines may break slightly differently.
 - **1.105:** Fluvent Sans Serif: the lowercase is spaced more evenly. Words such as `foci`,
   `axes` or `directrices` no longer look broken apart: straight stems have a little more
   room and `r`, `t`, `f` and `x` sit closer to their neighbours. No drawing changes; lines
