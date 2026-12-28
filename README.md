@@ -164,6 +164,9 @@ td.number {
 
 ## Changes
 
+- **1.108:** Fluvent Serif: round letters no longer look faceted at large sizes. The curves of
+  the font files now follow the drawings more closely; the Serif files are slightly larger. Widths
+  and kerning are the same. Fluvent Sans Serif and Fluvent Mono have no design changes.
 - **1.107:** Fluvent Serif: the hook of the `e` ends lower and just inside the bowl,
   with a wider opening under the bar, in every weight. The accented forms, `ę`, `æ` and `œ` follow it. Widths
   and kerning are the same, so lines do not break differently. Fluvent Sans Serif and Fluvent Mono
