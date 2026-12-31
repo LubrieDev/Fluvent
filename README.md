@@ -8,47 +8,31 @@ and block characters that terminal programs use.
 
 **Status:** the designs of the three families are final.
 
-![Fluvent Serif, Fluvent Sans Serif and Fluvent Mono](documentation/specimen-family.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-cover-dark.png"><img src="documentation/plate-cover-light.png" alt="Fluvent: a page in Serif, code in Mono and a phone in Sans Serif" width="100%"></picture>
 
 ## Fluvent Serif
 
-![Fluvent Serif](documentation/specimen-serif-cover.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-serif-dark.png"><img src="documentation/plate-serif-light.png" alt="Fluvent Serif: alphabet, figures, weights and text" width="100%"></picture>
 
-| | |
-|---|---|
-| ![Alphabet](documentation/specimen-serif-alphabet.png) | ![Figures](documentation/specimen-serif-figures.png) |
-| ![Punctuation and symbols](documentation/specimen-serif-punctuation.png) | ![Accented letters](documentation/specimen-serif-accents.png) |
-| ![Mathematical symbols](documentation/specimen-serif-math.png) | ![Weights](documentation/specimen-serif-weights.png) |
+<br><br>
 
-![Text](documentation/specimen-serif-text.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-serif-characters-dark.png"><img src="documentation/plate-serif-characters-light.png" alt="Every other character of Fluvent Serif" width="100%"></picture>
 
 ## Fluvent Sans Serif
 
-![Fluvent Sans Serif](documentation/specimen-sans-cover.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-sans-dark.png"><img src="documentation/plate-sans-light.png" alt="Fluvent Sans Serif: alphabet, figures, weights and text" width="100%"></picture>
 
-| | |
-|---|---|
-| ![Alphabet](documentation/specimen-sans-alphabet.png) | ![Figures](documentation/specimen-sans-figures.png) |
-| ![Punctuation and symbols](documentation/specimen-sans-punctuation.png) | ![Accented letters](documentation/specimen-sans-accents.png) |
-| ![Mathematical symbols](documentation/specimen-sans-math.png) | ![Weights](documentation/specimen-sans-weights.png) |
+<br><br>
 
-![Text](documentation/specimen-sans-text.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-sans-characters-dark.png"><img src="documentation/plate-sans-characters-light.png" alt="Every other character of Fluvent Sans Serif" width="100%"></picture>
 
 ## Fluvent Mono
 
-![Fluvent Mono](documentation/specimen-mono-cover.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-mono-dark.png"><img src="documentation/plate-mono-light.png" alt="Fluvent Mono: alphabet, figures, weights and code" width="100%"></picture>
 
-![Code](documentation/specimen-mono-code.png)
+<br><br>
 
-| | |
-|---|---|
-| ![Alphabet](documentation/specimen-mono-alphabet.png) | ![Figures](documentation/specimen-mono-figures.png) |
-| ![Punctuation and symbols](documentation/specimen-mono-punctuation.png) | ![Accented letters](documentation/specimen-mono-accents.png) |
-| ![Mathematical symbols](documentation/specimen-mono-math.png) | ![Weights](documentation/specimen-mono-weights.png) |
-
-![Box drawing and blocks](documentation/specimen-mono-boxes.png)
-
-![Text](documentation/specimen-mono-text.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="documentation/plate-mono-characters-dark.png"><img src="documentation/plate-mono-characters-light.png" alt="Every other character of Fluvent Mono" width="100%"></picture>
 
 ## What the fonts contain
 
@@ -164,6 +148,10 @@ td.number {
 
 ## Changes
 
+- **1.109:** `6` and `9` are now drawn in one piece in the three families, in every weight, and `∂` is
+  the `6` seen in a mirror. Spacing was reviewed pair by pair: collisions and tight or loose pairs are
+  fixed in Fluvent Serif and Fluvent Sans Serif, and in Fluvent Mono `__` shows two underscores and wide
+  letters have more space. Kerning changed, so some lines may break differently.
 - **1.108:** Fluvent Serif: round letters no longer look faceted at large sizes. The curves of
   the font files now follow the drawings more closely; the Serif files are slightly larger. Widths
   and kerning are the same. Fluvent Sans Serif and Fluvent Mono have no design changes.
