@@ -43,8 +43,10 @@ and block characters that terminal programs use.
   `0`–`9` and the space.
 - Latin Extended letters for other European languages and more, such as `ß æ œ ø ð þ`,
   `ą ć č ę ł ń ř š ž` and their capitals, with their combining marks.
-- Fractions `½ ⅓ ¼ ⅛`, currencies `₱ ₩ ₹ ₽`, the Greek letters `Π Ω μ π`, and symbols
-  such as `† ‡ • ‽ № ℅ ↑ ↓ ★ ♠ ♣ ♥ ♦ ♪ ✓ ⟨ ⟩`.
+- The modern Greek alphabet, `Α`–`Ω` and `α`–`ω` with `ς`, and its accented vowels, with
+  tonos and dialytika: `ά έ ή ί ό ύ ώ ϊ ϋ ΐ ΰ` and their capitals.
+- Fractions `½ ⅓ ¼ ⅛`, currencies `₱ ₩ ₹ ₽`, and symbols such as
+  `† ‡ • ‽ № ℅ ↑ ↓ ★ ♠ ♣ ♥ ♦ ♪ ✓ ✗ □ ⟨ ⟩`.
 - Punctuation and symbols: the ASCII set, `¡ ¿ « » ‹ ›`, curly quotes
   `‘ ’ “ ” ‚ „`, `… – — · § © ª º ° €`.
 - Accented letters for Spanish, French, Portuguese and German: `á é í ó ú ñ ü
@@ -52,7 +54,8 @@ and block characters that terminal programs use.
   combining accents.
 - Mathematical symbols: operators and relations `+ − ± × ÷ = ≠ ≈ ≡ < > ≤ ≥ ≪ ≫ ¬`,
   sets and logic `∀ ∃ ∈ ∉ ∋ ⊂ ⊃ ⊆ ⊇ ⊕ ∅ ∧ ∨ ∩ ∪ ∴ ∵ ∝`, geometry `∠ ⊥ ∥ ∘`,
-  arrows `← → ↔ ⇐ ⇒ ⇔`, `∑ ∏ ∫ √ ∞ ∂ ∇ ∆ Δ`
+  arrows `← → ↔ ⇐ ⇒ ⇔`, `∑ ∏ ∫ √ ∛ ∜ ∞ ∂ ∇ ∆ Δ`, `∓ ∄ ‖ ⋅ ∶ ∷`, ceiling and
+  floor `⌈ ⌉ ⌊ ⌋`, the transpose `ᵀ`, the signs `⁺ ⁼ ⁽ ⁾` and `₊ ₋ ₌ ₍ ₎`,
   and the double-struck sets `ℂ ℕ ℚ ℝ ℤ`, plus `¢ £ ¥ ® ™ ¶ µ ‰ ′ ″` and the
   no-break spaces.
 - In the Mono, every character has the same width (600 units of 1000; the combining
@@ -73,7 +76,7 @@ and block characters that terminal programs use.
   collide with the dot of the `i` or the `j`; in the Sans Serif, an arch joins both letters.
   The Mono has no ligatures: code shows exactly the characters it contains.
 
-The rest of the Greek alphabet, other scripts and every other character are
+Polytonic Greek, other scripts and every other character are
 not included. Applications show them in a fallback font.
 
 The fonts are unhinted, so on Windows they may look softer at small sizes than
@@ -144,10 +147,19 @@ td.number {
 
 ## Roadmap
 
-- The full Greek alphabet and other scripts.
+- Other scripts.
 
 ## Changes
 
+- **1.110:** the three families gain the whole modern Greek alphabet, with its accented
+  vowels, and more mathematics: `∓ ∄ ‖ ∛ ∜ ⌈ ⌉ ⌊ ⌋ ∶ ∷ ⋅ □ ✗ ᵀ` and the superscript and
+  subscript signs. `π` now has a straight bar, like `τ`, and the `O` and the `E` of `Œ`
+  join cleanly in Fluvent Serif and Fluvent Sans Serif. Combining accents now sit on their
+  letter in Fluvent Serif and Fluvent Sans Serif (OpenType `mark`). In Fluvent Sans Serif and
+  Fluvent Mono `∫` is redrawn with ball terminals, like that of the Serif; `₩`, `%` and `‰` are
+  cleaner in Bold. In Fluvent Serif `ⁿ` has the weight and baseline of the superscript figures,
+  and the lower bar of `≤ ≥` is a stroke of its own. `ⁿ` follows the superscript figures in the
+  other two families as well, and `ᵀ` is heavier in their Bold. Everything else is as in 1.109.
 - **1.109:** `6` and `9` are now drawn in one piece in the three families, in every weight, and `∂` is
   the `6` seen in a mirror. Spacing was reviewed pair by pair: collisions and tight or loose pairs are
   fixed in Fluvent Serif and Fluvent Sans Serif, and in Fluvent Mono `__` shows two underscores and wide
